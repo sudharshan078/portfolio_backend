@@ -1,0 +1,16 @@
+fastapi==0.110.0
+uvicorn==0.29.0
+python-dotenv==1.0.1
+
+langchain==0.2.1
+langchain-community==0.2.1
+langchain-openai==0.1.8
+langchain-text-splitters==0.2.0
+
+sentence-transformers==2.7.0
+torch==2.2.2
+
+faiss-cpu==1.7.4
+rank-bm25==0.2.2
+
+pydantic==2.7.1
